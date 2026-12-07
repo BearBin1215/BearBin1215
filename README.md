@@ -11,8 +11,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BearBin1215&layout=compact&hide_border=true&langs_count=6&theme=tokyonight&card_width=460px" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BearBin1215&layout=compact&hide_border=true&langs_count=6&theme=buefy&card_width=460px" alt="languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BearBin1215&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&card_width=460px" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BearBin1215&layout=compact&hide_border=true&langs_count=8&theme=buefy&card_width=460px" alt="languages" />
   </picture>
 </p>
 
